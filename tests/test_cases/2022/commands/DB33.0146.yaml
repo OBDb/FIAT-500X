@@ -14,6 +14,9 @@ test_cases:
     18DAF11003414640
     18DAF14B03414640
 - expected_values:
+    AAT: 33
+  response: 18DAF11003414649
+- expected_values:
     AAT: 35
   response: |-
     18DAF1100341464C
@@ -27,5 +30,5 @@ test_cases:
     18DAF14B0341462A
     18DAF1100341462A
 - expected_values:
-    AAT: 215
+    AAT: null
   response: 18DAF14B034146FF
